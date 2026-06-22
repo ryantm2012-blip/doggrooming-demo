@@ -1,0 +1,6 @@
+{
+  "name": "Paws & Bubbles Dog Grooming",
+  "description": "Premium, warm and trustworthy dog grooming services in Cape Town, South Africa. Family-owned with over 8 years of gentle pet grooming experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
